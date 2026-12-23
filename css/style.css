@@ -874,7 +874,23 @@ button { border: none; cursor: pointer; background: none; }
 }
 
 /* performance: não renderiza o que está fora da tela até chegar perto */
-.case, .projetos, .agente-ia, .depoimentos, .faq, .beneficios, .servicos, .planos, .novos-servicos {
+.case, .projetos, .faq, .beneficios, .servicos, .planos, .novos-servicos {
   content-visibility: auto;
   contain-intrinsic-size: auto 900px;
+}
+
+/* v2 */
+.case-passo { grid-template-columns: 56px 1fr 340px; }
+.case-foto { height: auto; display: flex; flex-direction: column; gap: 10px; border-radius: 0; }
+.case-foto img { width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--borda); }
+.case-corpo a { color: var(--brilho); text-decoration: underline; overflow-wrap: anywhere; }
+.case-sem-site { height: 150px; border-radius: 12px; border: 1px solid var(--borda); background: rgba(124,58,237,.08); display: flex; flex-direction: column; gap: 10px; align-items: center; justify-content: center; color: var(--texto-sub); font-size: .85rem; }
+.case-sem-site i { font-size: 2rem; color: var(--roxo-clr); }
+.projetos-grid { max-width: 780px; margin: 0 auto; }
+.agente-ia { background: none; padding: 80px 0 0; }
+.selo-premium { display: inline-flex; gap: 8px; align-items: center; background: linear-gradient(135deg, var(--roxo-esc), var(--roxo)); color: #fff; font-size: .75rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; padding: 6px 16px; border-radius: 50px; margin-bottom: 14px; }
+@media (max-width: 860px) {
+  .case-passo { grid-template-columns: 48px 1fr; }
+  .case-foto { height: auto; }
+  .agente-ia { padding: 56px 0 0; }
 }

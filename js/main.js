@@ -251,7 +251,7 @@ if (form) {
       return;
     }
 
-    const texto = `Olá Alana! 👋\n\n*Nome:* ${nome}\n*WhatsApp:* ${whats}\n*Empresa/Serviço:* ${empresa || 'Não informado'}\n*Tipo de site:* ${tipo || 'Não informado'}\n*Mensagem:* ${msg || 'Nenhuma mensagem adicional'}\n\nGostaria de um orçamento!\n(origem: ${ORIGEM})`;
+    const texto = `Olá Alana! 👋\n\n*Nome:* ${nome}\n*WhatsApp:* ${whats}\n*Empresa/Serviço:* ${empresa || 'Não informado'}\n*O que preciso:* ${tipo || 'Não informado'}\n*Mensagem:* ${msg || 'Nenhuma mensagem adicional'}\n\nGostaria de um orçamento!\n(origem: ${ORIGEM})`;
     window.open(`https://wa.me/${WA_NUM}?text=${encodeURIComponent(texto)}`, '_blank', 'noopener');
 
     formOk.textContent = `Obrigada, ${nome.split(' ')[0]}! Abrimos o WhatsApp com a sua mensagem. Se não abriu, toque no botão verde no canto da tela.`;
